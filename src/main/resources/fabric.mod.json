@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sultan_client",
+  "version": "${version}",
+  "name": "SULTAN CLIENT",
+  "description": "A client-side utility and practice menu for Minecraft 1.21.11.",
+  "authors": [
+    "Sultan"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.sultan.client.SultanClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "sultan_client.mixins.json"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "key.sultan_client.open_menu": "Open SULTAN CLIENT",
+  "key.sultan_client.zoom": "SULTAN Zoom",
+  "key.sultan_client.stash_scan": "Scan nearby containers",
+  "key.sultan_client.tripwire_scan": "Scan nearby tripwire",
+  "key.sultan_client.stopwatch": "Stopwatch start/stop",
+  "key.sultan_client.stopwatch_reset": "Stopwatch reset"
+}
